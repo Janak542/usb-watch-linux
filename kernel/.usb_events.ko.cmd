@@ -1,0 +1,1 @@
+savedcmd_/home/janak/usb-watch/kernel/usb_events.ko := ld -r -m elf_x86_64 -z noexecstack --build-id=sha1  -T scripts/module.lds -o /home/janak/usb-watch/kernel/usb_events.ko /home/janak/usb-watch/kernel/usb_events.o /home/janak/usb-watch/kernel/usb_events.mod.o

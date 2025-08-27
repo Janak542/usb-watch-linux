@@ -1,0 +1,1 @@
+savedcmd_/home/janak/usb-watch/kernel/Module.symvers :=  scripts/mod/modpost -M -m -a      -o /home/janak/usb-watch/kernel/Module.symvers -T /home/janak/usb-watch/kernel/modules.order -i Module.symvers -e 
